@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt Refractor",
+    "description": "Before a message is sent, refines and expands it with DeepSeek Flash using the full conversation context, then lets you edit the result before it reaches the model."
+  }
+}

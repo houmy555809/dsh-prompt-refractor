@@ -1,0 +1,77 @@
+{
+  "name": "dsh-prompt-refractor",
+  "version": "0.1.0",
+  "description": "Refine and expand each outgoing prompt with DeepSeek Flash and the full conversation context before you send it. A DeepSeek Harness (DSH) web plugin.",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "prompt-refinement",
+    "prompt-engineering",
+    "deepseek-flash",
+    "cordis"
+  ],
+  "license": "MIT",
+  "author": "Hou Muyang (https://github.com/houmy555809)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/houmy555809/dsh-prompt-refractor.git"
+  },
+  "homepage": "https://github.com/houmy555809/dsh-prompt-refractor#readme",
+  "bugs": {
+    "url": "https://github.com/houmy555809/dsh-prompt-refractor/issues"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "docs/*.png",
+    "test/*.mjs"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "prepack": "npm test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.5"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.0.5"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

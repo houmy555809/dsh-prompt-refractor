@@ -1,0 +1,8 @@
+- insert:
+    - id: prompt-refractor
+      name: 'dsh-prompt-refractor'
+      config:
+        provider: deepseek-official
+        model: deepseek-flash
+        maxOutputTokens: 4096
+        timeoutMs: 60000

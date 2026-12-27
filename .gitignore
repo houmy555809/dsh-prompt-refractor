@@ -1,0 +1,5 @@
+node_modules/
+release/
+*.tgz
+npm-debug.log*
+.DS_Store

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Prompt Refractor">
+  <defs>
+    <linearGradient id="pr-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="pr-glass" x1="20" y1="14" x2="44" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#DBEAFE" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#pr-bg)"/>
+  <path d="M20 22.5C20 18.36 23.36 15 27.5 15H44L36 25H27.5C26.12 25 25 26.12 25 27.5V37H20V22.5Z" fill="url(#pr-glass)"/>
+  <path d="M20 27L28 37H38C40.76 37 43 39.24 43 42V49H37V42C37 41.45 36.55 41 36 41H25.5L20 32.5V27Z" fill="#FFFFFF" fill-opacity="0.72"/>
+  <path d="M43.2 13.2L44.53 17.97L49.3 19.3L44.53 20.63L43.2 25.4L41.87 20.63L37.1 19.3L41.87 17.97L43.2 13.2Z" fill="#FFFFFF"/>
+  <circle cx="51.5" cy="40.5" r="2.5" fill="#FDE68A"/>
+  <circle cx="38" cy="52" r="1.5" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>
